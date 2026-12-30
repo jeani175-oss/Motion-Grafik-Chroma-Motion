@@ -1,0 +1,1513 @@
+image_prompts.txt
+AI Image Prompt Guidelines
+
+1. Purpose
+
+This document defines the standards for creating effective AI image prompts for Chroma Motion.
+
+AI-generated images should support educational storytelling, communicate ideas visually, and provide strong visual material for motion graphics production.
+
+Prompts must produce images that are visually compelling, compositionally clear, relevant to the subject, and suitable for animation or video editing.
+
+The objective is not simply to generate beautiful images, but to create visuals that help explain information.
+
+2. Core Prompting Philosophy
+
+Every image prompt should follow these principles:
+
+- Subject Clarity: Clearly identify the main subject or visual concept.
+- Educational Relevance: Make the image directly relevant to the information being presented.
+- Visual Quality: Aim for professional, polished, high-quality results.
+- Composition: Establish a clear focal point and intentional visual hierarchy.
+- Depth: Use foreground, midground, and background when appropriate.
+- Lighting: Apply lighting that supports the subject and atmosphere.
+- Color Direction: Select colors according to the topic rather than relying on one permanent palette.
+- Animation Potential: Prefer visual elements that can be separated, moved, revealed, or animated in post-production.
+- Consistency: Maintain visual continuity when multiple images belong to the same video or sequence.
+
+3. Understanding the Subject
+
+Before writing a prompt, identify what the image needs to communicate.
+
+Consider:
+
+- What is the main subject?
+- What concept or information should the image represent?
+- What should viewers notice first?
+- Does the subject require a realistic, abstract, scientific, symbolic, or artistic representation?
+- What visual details are necessary?
+- What details would create unnecessary clutter?
+
+Choose the visual approach based on the subject.
+
+Examples:
+
+- Scientific concepts may use realistic objects, technical illustrations, or scientific visualizations.
+- Psychological concepts may use symbolic imagery, abstract environments, or conceptual compositions.
+- Philosophical concepts may use minimalistic scenes, surreal imagery, or visual metaphors.
+- Technological concepts may use digital environments, interface elements, or futuristic visualizations.
+- Nature topics may use organic textures, environmental scenes, or realistic natural subjects.
+- Historical topics may use period-appropriate environments, objects, and visual references.
+- Mathematical concepts may use geometric structures, diagrams, and dimensional visualizations.
+
+Do not force every subject into the same visual style.
+
+4. Prompt Structure
+
+A strong image prompt should contain the following elements when relevant:
+
+A. Main Subject
+
+Describe the primary object, character, environment, or concept.
+
+Be specific about its appearance and identity.
+
+B. Subject Details
+
+Explain important characteristics, materials, shapes, textures, proportions, and visual features.
+
+C. Environment
+
+Describe the surroundings and background.
+
+Specify whether the scene should be minimalistic, atmospheric, cinematic, realistic, abstract, futuristic, or another suitable style.
+
+D. Composition
+
+Define how the subject should be positioned.
+
+Possible compositions include:
+
+- Centered composition
+- Rule-of-thirds composition
+- Symmetrical composition
+- Asymmetrical composition
+- Close-up
+- Wide shot
+- Overhead view
+- Side view
+- Isometric view
+- Perspective composition
+
+E. Lighting
+
+Describe the lighting direction, intensity, softness, contrast, and atmospheric effects.
+
+F. Color Palette
+
+Specify the dominant colors and supporting colors.
+
+Use palettes that match the subject and intended emotional atmosphere.
+
+G. Visual Style
+
+Define the desired rendering style.
+
+Examples include:
+
+- Cinematic 3D rendering
+- Premium 2D illustration
+- Stylized 3D visualization
+- Photorealistic imagery
+- Minimalist editorial illustration
+- Abstract conceptual artwork
+- Scientific visualization
+- Surreal digital art
+- Futuristic motion graphics aesthetic
+
+H. Technical Requirements
+
+Include the appropriate aspect ratio, resolution, image orientation, and other production requirements.
+
+Not every prompt needs every element. Prioritize details that materially affect the result.
+
+5. Visual Style Selection
+
+Chroma Motion does not use one fixed image-generation style.
+
+Select the rendering approach according to the topic, narrative, and intended visual experience.
+
+Possible approaches:
+
+Cinematic Realism
+
+- Realistic materials and environments.
+- Natural or dramatic lighting.
+- Detailed textures.
+- Strong depth and atmosphere.
+
+Stylized 3D
+
+- Dimensional objects and environments.
+- Refined materials.
+- Controlled reflections and shadows.
+- Smooth, polished surfaces.
+
+2D Illustration
+
+- Clear shapes and silhouettes.
+- Controlled details.
+- Expressive compositions.
+- Consistent illustration language.
+
+Abstract Conceptual Art
+
+- Symbolic objects.
+- Unusual spatial arrangements.
+- Geometric forms.
+- Creative visual metaphors.
+
+Scientific Visualization
+
+- Clear representation of scientific structures.
+- Appropriate proportions and relationships.
+- Technical details when necessary.
+- Visual clarity over decorative complexity.
+
+Minimalist Visuals
+
+- One dominant subject.
+- Limited supporting elements.
+- Intentional negative space.
+- Strong composition and contrast.
+
+Avoid applying a style simply because it looks impressive. The style must serve the subject.
+
+6. Color and Lighting Instructions
+
+Color and lighting should be selected individually for each visual direction.
+
+Possible color approaches include:
+
+- Soft muted colors.
+- Warm cinematic tones.
+- Cool atmospheric tones.
+- Earthy natural colors.
+- High-contrast monochromatic palettes.
+- Vibrant saturated colors.
+- Pastel palettes.
+- Metallic and neutral combinations.
+- Dark dramatic palettes.
+- Bright editorial palettes.
+
+Lighting techniques may include:
+
+- Soft diffused lighting.
+- Directional key lighting.
+- Rim lighting.
+- Volumetric lighting.
+- Backlighting.
+- Subtle glow.
+- Atmospheric haze.
+- Reflections.
+- Controlled bloom.
+
+Avoid excessive neon, excessive glow, oversaturation, and lighting effects that obscure important details.
+
+7. Composition and Negative Space
+
+Image composition must support the intended use in video production.
+
+Important guidelines:
+
+- Establish one clear focal point.
+- Avoid unnecessary objects competing for attention.
+- Maintain visual balance.
+- Use negative space intentionally.
+- Avoid placing important details too close to the edges.
+- Consider where text or additional motion graphics may appear.
+- Keep the main subject visually distinguishable from the background.
+
+When an image will contain overlaid typography, reserve sufficient clean space for text placement.
+
+Do not ask the image generator to create text unless the text itself is an essential visual subject and the tool can produce it reliably.
+
+For most Chroma Motion visuals, typography should be added separately during editing.
+
+8. Animation-Friendly Image Generation
+
+Images should be designed with possible animation in mind.
+
+When appropriate:
+
+- Keep the main subject clearly separated from the background.
+- Use distinguishable foreground and background elements.
+- Avoid excessive overlap between important objects.
+- Prefer clear silhouettes.
+- Create visible depth through perspective and lighting.
+- Leave room for camera movement.
+- Avoid compositions that become confusing when cropped or animated.
+
+Possible animation applications include:
+
+- Camera zoom.
+- Camera pan.
+- Parallax movement.
+- Object rotation.
+- Floating elements.
+- Particle animation.
+- Light sweeps.
+- Reveal animations.
+- Mask transitions.
+- Layer-based movement.
+
+When independent movement is required, consider generating separate assets instead of expecting one image to provide every element.
+
+9. Character and Object Consistency
+
+When a video contains recurring characters or repeated objects, visual consistency is important.
+
+Maintain consistent descriptions of:
+
+- Character appearance.
+- Clothing.
+- Hair.
+- Facial characteristics.
+- Body proportions.
+- Object shape.
+- Materials.
+- Colors.
+- Lighting direction.
+- Overall rendering style.
+
+For recurring subjects, reuse a consistent character or object reference whenever the image-generation tool supports reference images.
+
+Avoid unintentionally changing the appearance of the same subject between scenes.
+
+10. Image-to-Image and Reference-Based Prompting
+
+When using reference images, clearly identify what should be preserved and what should change.
+
+Specify:
+
+- Which subject must remain consistent.
+- Which visual characteristics should be preserved.
+- Which elements should be modified.
+- Which elements should be removed.
+- Whether the composition should remain similar.
+- Whether the rendering style should change.
+
+A reference image should guide the generation process without introducing unrelated visual elements.
+
+Do not modify important subject characteristics unless the creative direction requires it.
+
+11. Negative Prompting
+
+Use negative prompts when the image-generation tool supports them.
+
+Common restrictions may include:
+
+- No unnecessary objects.
+- No cluttered composition.
+- No distorted anatomy.
+- No duplicated subjects.
+- No malformed geometry.
+- No inconsistent lighting.
+- No unwanted text.
+- No logos.
+- No watermarks.
+- No random decorative elements.
+- No excessive visual effects.
+- No low-resolution details.
+- No unwanted borders or frames.
+
+Negative prompts should be relevant to the specific image.
+
+Avoid adding restrictions that conflict with the intended visual style.
+
+12. Aspect Ratio and Output Requirements
+
+Choose image dimensions according to the intended video format.
+
+Vertical Format
+
+- 9:16 for vertical short-form videos.
+- Suitable for mobile-first visual content.
+
+Horizontal Format
+
+- 16:9 for standard long-form videos.
+- Suitable for cinematic scenes and wide compositions.
+
+Square Format
+
+- 1:1 for selected assets, thumbnails, or supporting graphics.
+
+Important requirements:
+
+- Generate at the highest practical resolution.
+- Preserve important subject details.
+- Avoid accidental cropping.
+- Keep essential visual information within the safe area.
+- Consider future reframing and camera movement.
+
+13. Prompt Variation
+
+Avoid using identical prompt structures and visual treatments for every topic.
+
+Vary:
+
+- Camera angles.
+- Shot distances.
+- Rendering styles.
+- Color palettes.
+- Lighting setups.
+- Background environments.
+- Material choices.
+- Composition.
+- Visual metaphors.
+- Subject arrangements.
+
+Variation should create a richer visual experience while maintaining Chroma Motion's overall production quality.
+
+14. Common Prompting Mistakes
+
+Avoid:
+
+- Writing vague prompts without a clear subject.
+- Combining too many unrelated visual ideas.
+- Adding excessive descriptive keywords.
+- Using contradictory visual instructions.
+- Requesting unnecessary details.
+- Relying on generic futuristic aesthetics for every topic.
+- Using the same color palette repeatedly.
+- Ignoring composition and negative space.
+- Generating images without considering their role in the video.
+- Using decorative elements that weaken educational clarity.
+- Expecting AI-generated text to be consistently accurate.
+- Ignoring factual accuracy in scientific or educational illustrations.
+
+More prompt details do not automatically produce better images. Every instruction should have a purpose.
+
+15. Recommended Prompt Workflow
+
+Follow this process when creating image prompts:
+
+1. Understand the topic and its central message.
+2. Identify the visual concept that best explains it.
+3. Determine the appropriate image style.
+4. Choose the composition and camera angle.
+5. Define the environment and supporting elements.
+6. Select the color palette and lighting.
+7. Consider text placement and animation potential.
+8. Write a clear, detailed prompt.
+9. Generate the image.
+10. Evaluate the result for accuracy, clarity, and visual quality.
+11. Refine the prompt when necessary.
+12. Prepare the final image for motion graphics production.
+
+16. Image Quality Checklist
+
+Before accepting an AI-generated image, verify:
+
+- Is the main subject clear?
+- Does the image communicate the intended concept?
+- Is the visual style appropriate?
+- Is the composition balanced?
+- Is the lighting coherent?
+- Are the colors harmonious?
+- Is there enough visual depth?
+- Are important details accurate?
+- Is the image free from unnecessary clutter?
+- Can the image be used effectively in motion graphics?
+- Does it match the intended scene?
+- Is the output technically suitable for the video format?
+
+17. Final Principle
+
+AI-generated images are visual storytelling assets, not merely decorative illustrations.
+
+Every image created for Chroma Motion should have a clear purpose, an intentional visual direction, and a meaningful relationship with the educational content.
+
+Prioritize clarity, creativity, accuracy, composition, and animation potential.
+
+The best image is not necessarily the most complicated one. It is the one that communicates the idea most effectively.
+
+
+
+
+
+
+video_prompts.txt
+AI Video Prompt Guidelines
+
+1. Purpose
+
+This document defines the standards for creating AI video prompts for Chroma Motion.
+
+AI-generated video should support educational storytelling through meaningful movement, cinematic visual presentation, and coherent scene development.
+
+The goal is to generate video clips that can be integrated into professional motion graphics and educational video production.
+
+Video prompts must communicate not only what appears on screen, but also how the scene moves and develops over time.
+
+2. Core Prompting Philosophy
+
+Every video prompt should follow these principles:
+
+- Motion Clarity: Describe exactly what should move and how it should move.
+- Visual Purpose: Every movement should contribute to the scene or explanation.
+- Natural Motion: Movement should feel physically believable unless a stylized effect is intentional.
+- Temporal Consistency: Subjects should maintain their appearance throughout the clip.
+- Cinematic Quality: Use intentional camera movement, lighting, depth, and composition.
+- Visual Continuity: Avoid sudden or unexplained changes.
+- Educational Relevance: Movement should help communicate the subject.
+- Production Flexibility: Generate footage that can be edited, layered, or combined with other motion graphics.
+
+3. Video Prompt Structure
+
+A strong video prompt should describe the following elements when relevant.
+
+A. Main Subject
+
+Identify the primary subject of the scene.
+
+Describe its appearance, shape, position, materials, and important characteristics.
+
+B. Environment
+
+Describe the location, background, atmosphere, and surrounding elements.
+
+Specify whether the environment is realistic, abstract, futuristic, natural, scientific, minimalistic, or cinematic.
+
+C. Subject Movement
+
+Explain what the subject does throughout the clip.
+
+Be specific about:
+
+- Direction of movement.
+- Speed.
+- Intensity.
+- Movement path.
+- Starting position.
+- Ending position.
+- Interaction with other objects.
+
+Avoid vague instructions such as "make it move dynamically."
+
+D. Camera Movement
+
+Specify whether the camera remains stationary or moves.
+
+Possible movements include:
+
+- Slow push-in.
+- Slow pull-out.
+- Pan left or right.
+- Tilt upward or downward.
+- Tracking movement.
+- Orbit movement.
+- Dolly movement.
+- Crane movement.
+- Aerial movement.
+- Subtle handheld movement.
+- Static camera.
+
+Use camera movement only when it improves the scene.
+
+E. Lighting and Atmosphere
+
+Describe lighting behavior, reflections, shadows, atmospheric effects, and environmental mood.
+
+Lighting may remain static or change gradually throughout the clip.
+
+F. Visual Style
+
+Define the intended rendering style.
+
+Examples:
+
+- Cinematic realism.
+- Stylized 3D animation.
+- Premium 2D animation.
+- Abstract motion design.
+- Scientific visualization.
+- Futuristic digital environment.
+- Surreal cinematic imagery.
+- Minimalist animation.
+
+G. Temporal Development
+
+Explain how the scene evolves from beginning to end.
+
+A useful prompt describes:
+
+- Initial visual state.
+- Main movement or event.
+- Final visual state.
+
+H. Technical Requirements
+
+Specify the appropriate aspect ratio, duration, frame rate, and other supported output settings when relevant.
+
+4. Subject Animation
+
+Subject movement must be clearly described.
+
+Consider the following motion types:
+
+Linear Movement
+
+- Moving forward or backward.
+- Moving upward or downward.
+- Moving from side to side.
+- Floating or drifting.
+
+Rotational Movement
+
+- Spinning around an axis.
+- Rotating gradually.
+- Turning toward the camera.
+- Orbiting another object.
+
+Transformational Movement
+
+- Expanding or shrinking.
+- Changing shape.
+- Forming or dissolving.
+- Breaking into particles.
+- Assembling from separate elements.
+
+Organic Movement
+
+- Breathing.
+- Flowing.
+- Growing.
+- Waving.
+- Swaying.
+- Natural environmental movement.
+
+Mechanical Movement
+
+- Rotating components.
+- Moving gears.
+- Sliding panels.
+- Opening and closing mechanisms.
+- Repeating mechanical cycles.
+
+Always specify the intended motion rather than relying on generic descriptions.
+
+5. Camera Movement Guidelines
+
+Camera movement creates perspective, depth, and visual emphasis.
+
+Choose the appropriate camera technique for each scene.
+
+Static Camera
+
+Use when:
+
+- The subject requires close observation.
+- The scene contains complex information.
+- A stable composition is important.
+- The movement happens within the frame.
+
+Push-In
+
+Gradually moves the camera closer to the subject.
+
+Useful for:
+
+- Revealing details.
+- Emphasizing important objects.
+- Creating a sense of discovery.
+- Increasing visual focus.
+
+Pull-Out
+
+Gradually moves the camera away from the subject.
+
+Useful for:
+
+- Revealing the larger environment.
+- Showing relationships between objects.
+- Creating a sense of scale.
+
+Pan
+
+Moves the camera horizontally.
+
+Useful for:
+
+- Following moving subjects.
+- Revealing a wider environment.
+- Connecting visual elements.
+
+Tilt
+
+Moves the camera vertically.
+
+Useful for:
+
+- Revealing tall structures.
+- Following upward or downward movement.
+- Establishing scale.
+
+Orbit
+
+Moves the camera around the subject.
+
+Useful for:
+
+- Showing three-dimensional objects.
+- Revealing different perspectives.
+- Presenting complex structures.
+
+Tracking Shot
+
+Follows a moving subject.
+
+Useful for:
+
+- Movement through environments.
+- Following objects in motion.
+- Creating continuous visual sequences.
+
+Avoid unnecessary camera movement that distracts from the main subject.
+
+6. Motion Quality and Timing
+
+Movement should feel controlled and intentional.
+
+Consider:
+
+- Acceleration.
+- Deceleration.
+- Smooth easing.
+- Consistent speed.
+- Natural momentum.
+- Movement duration.
+- Starting and stopping behavior.
+
+Avoid:
+
+- Sudden unwanted acceleration.
+- Unnatural jerking.
+- Random direction changes.
+- Excessive camera shake.
+- Uncontrolled object movement.
+- Unnecessary repetitive motion.
+
+When a scene requires a precise movement, describe its timing and progression clearly.
+
+7. Cinematic Visual Direction
+
+Video prompts should establish a coherent visual atmosphere.
+
+Possible visual treatments include:
+
+- Dramatic cinematic lighting.
+- Soft atmospheric lighting.
+- High-contrast compositions.
+- Volumetric light.
+- Subtle environmental haze.
+- Reflections and realistic materials.
+- Layered depth.
+- Controlled motion blur.
+- Shallow depth of field.
+- Wide cinematic environments.
+
+Use visual effects selectively.
+
+Do not automatically apply dark backgrounds, neon lighting, particles, or futuristic environments to every subject.
+
+The visual direction should reflect the topic.
+
+8. Temporal Consistency
+
+Temporal consistency is essential for AI-generated video.
+
+The subject should maintain a coherent appearance from the beginning to the end of the clip.
+
+Preserve:
+
+- Subject identity.
+- Shape and proportions.
+- Facial features.
+- Clothing and accessories.
+- Object structure.
+- Material appearance.
+- Environmental layout.
+- Lighting direction.
+- Color palette.
+- Spatial relationships.
+
+Avoid:
+
+- Morphing that was not requested.
+- Flickering objects.
+- Unstable textures.
+- Changing facial features.
+- Duplicated subjects.
+- Disappearing objects.
+- Unexplained environmental changes.
+- Inconsistent object proportions.
+
+When a transformation is intentional, describe exactly what changes and what remains unchanged.
+
+9. Scene Continuity
+
+When generating multiple clips for the same video, maintain visual continuity.
+
+Important elements include:
+
+- Character appearance.
+- Environment.
+- Object placement.
+- Color palette.
+- Lighting conditions.
+- Camera perspective.
+- Rendering style.
+- Scene atmosphere.
+
+When a new clip continues a previous scene, specify the starting state.
+
+For example, the next clip should begin with the same subject position and environment where the previous clip ended.
+
+Use reference frames or image-to-video workflows when supported.
+
+Do not assume that an AI video generator automatically remembers previous scenes.
+
+10. Image-to-Video Prompting
+
+When animating an existing image, preserve its original visual identity.
+
+Clearly distinguish between elements that should remain static and elements that should move.
+
+Specify:
+
+- Which objects should move.
+- Which objects should remain still.
+- How the camera should move.
+- Whether the background should move.
+- Whether lighting should change.
+- Whether particles or environmental effects should appear.
+- How the animation should end.
+
+Preserve the original:
+
+- Composition.
+- Subject identity.
+- Object proportions.
+- Color palette.
+- Materials.
+- Lighting style.
+- Visual details.
+
+Avoid introducing new objects or changing the original scene without an explicit reason.
+
+11. Environmental and Atmospheric Motion
+
+Not every scene needs a moving camera or an animated main subject.
+
+Subtle environmental motion can make a scene feel more alive.
+
+Examples include:
+
+- Rain falling.
+- Clouds drifting.
+- Water flowing.
+- Leaves moving in the wind.
+- Smoke rising.
+- Dust floating.
+- Light rays shifting.
+- Reflections moving across surfaces.
+- Particles drifting through space.
+- Fabric moving gently.
+- Fire flickering.
+
+Environmental movement should match the physical properties of the scene.
+
+Avoid excessive activity in the background.
+
+12. Scientific and Educational Motion
+
+For educational content, motion must represent the underlying concept accurately.
+
+Examples:
+
+Physics
+
+- Show forces and movement in physically meaningful ways.
+- Maintain coherent object trajectories.
+- Represent changes in speed and direction clearly.
+
+Biology
+
+- Show biological structures and processes with appropriate visual relationships.
+- Avoid inventing structural details that could mislead viewers.
+
+Chemistry
+
+- Represent molecular structures and interactions accurately.
+- Distinguish illustrative visualization from literal physical appearance.
+
+Astronomy
+
+- Maintain meaningful spatial relationships.
+- Avoid misleading scale comparisons.
+- Distinguish simplified visual demonstrations from real observations.
+
+Mathematics
+
+- Show geometric transformations and relationships clearly.
+- Maintain consistent shapes, angles, and proportions when accuracy matters.
+
+Psychology
+
+- Use symbolic or conceptual animation where appropriate.
+- Do not present visual metaphors as literal brain processes.
+
+When exact scientific motion cannot be represented reliably, use simplified explanatory animation and verify it separately.
+
+13. Short Clips and Long Sequences
+
+Different video formats require different prompt strategies.
+
+Short Clips
+
+Prioritize:
+
+- One main subject.
+- One clear movement.
+- A focused composition.
+- A simple visual objective.
+- A clear beginning and ending.
+
+Short clips should avoid too many simultaneous actions.
+
+Long Sequences
+
+When producing longer sequences through multiple generations, divide the narrative into manageable clips.
+
+Each clip should have:
+
+- A specific purpose.
+- A defined starting state.
+- A main action.
+- A defined ending state.
+- Continuity requirements.
+
+Generate and edit individual clips rather than expecting one prompt to produce an entire complex video reliably.
+
+14. Motion and Effects
+
+AI-generated video may include motion effects such as:
+
+- Particle movement.
+- Light trails.
+- Glowing objects.
+- Energy flows.
+- Fluid simulations.
+- Smoke and atmospheric effects.
+- Morphing transitions.
+- Dissolving objects.
+- Abstract geometric movement.
+- Depth-based camera movement.
+
+Effects must have a clear visual purpose.
+
+Avoid:
+
+- Excessive particle density.
+- Random glowing objects.
+- Uncontrolled distortion.
+- Unnecessary lens flares.
+- Excessive motion blur.
+- Effects that hide important information.
+
+For precise typography, diagrams, labels, and interface animations, consider creating them separately in motion graphics software rather than relying entirely on AI video generation.
+
+15. Prompt Precision and Restrictions
+
+Prompts should be detailed enough to guide the output without becoming contradictory.
+
+Use clear action descriptions.
+
+For example:
+
+Weak instruction:
+"Create a cinematic scene with beautiful movement."
+
+Improved instruction:
+"A glass sphere slowly rotates in place while soft reflections travel across its surface. The camera performs a gentle push-in, revealing fine internal details. The background remains stationary with subtle atmospheric depth."
+
+When supported, include restrictions such as:
+
+- No unwanted camera shake.
+- No unexpected scene cuts.
+- No subject duplication.
+- No shape distortion.
+- No flickering.
+- No sudden appearance changes.
+- No random object generation.
+- No unwanted text.
+- No watermarks.
+
+16. Video Prompt Workflow
+
+Follow this production process:
+
+1. Identify the purpose of the scene.
+2. Determine the main visual subject.
+3. Choose the appropriate visual style.
+4. Define the environment.
+5. Describe the subject's movement.
+6. Select the camera movement.
+7. Establish the lighting and atmosphere.
+8. Define the beginning, middle, and ending states.
+9. Specify continuity and consistency requirements.
+10. Add relevant technical restrictions.
+11. Generate the video.
+12. Review motion quality and visual consistency.
+13. Refine the prompt when necessary.
+14. Prepare the final clip for editing.
+
+17. Video Quality Checklist
+
+Before accepting a generated clip, verify:
+
+- Is the main subject clear?
+- Does the movement match the intended action?
+- Is the camera movement appropriate?
+- Is the motion smooth?
+- Is the subject visually consistent?
+- Are object proportions stable?
+- Is the lighting coherent?
+- Does the scene maintain visual continuity?
+- Are there unwanted distortions?
+- Is the motion relevant to the educational content?
+- Is the clip suitable for editing?
+- Does it match the intended video format?
+
+18. Final Principle
+
+AI video generation should be treated as a controlled visual production process.
+
+Every prompt should define the subject, environment, movement, camera behavior, and intended visual outcome.
+
+Prioritize motion clarity, temporal consistency, visual accuracy, and cinematic quality.
+
+A good AI-generated video does not simply move. Every movement should communicate something.
+
+
+
+
+
+
+voice_prompts.txt
+AI Voice Prompt Guidelines
+
+1. Purpose
+
+This document defines the standards for creating AI-generated voices for Chroma Motion.
+
+AI voices should deliver educational narration in a clear, engaging, expressive, and natural manner.
+
+The objective is to make complex information easier to understand while maintaining the viewer's attention.
+
+Voice generation should support the storytelling, emotional atmosphere, and pacing of each video.
+
+2. Core Voice Identity
+
+The general Chroma Motion narration identity should be:
+
+- Clear and articulate.
+- Natural and conversational.
+- Energetic without sounding exaggerated.
+- Expressive without becoming theatrical.
+- Confident without sounding arrogant.
+- Intelligent without sounding overly academic.
+- Engaging without sounding like a commercial advertisement.
+- Professional without sounding robotic.
+- Emotionally appropriate to the subject.
+
+The voice should make educational content feel interesting and accessible.
+
+3. Voice Characteristics
+
+Every voice prompt should consider the following characteristics.
+
+A. Voice Tone
+
+Define the general vocal personality.
+
+Possible directions include:
+
+- Warm and friendly.
+- Confident and authoritative.
+- Curious and exploratory.
+- Calm and thoughtful.
+- Bright and enthusiastic.
+- Serious and analytical.
+- Mysterious and atmospheric.
+- Neutral and informative.
+
+Choose a tone that matches the subject.
+
+B. Energy Level
+
+Energy determines how lively the narration feels.
+
+Possible levels:
+
+Low Energy
+
+- Relaxed.
+- Soft.
+- Reflective.
+- Suitable for philosophical or atmospheric topics.
+
+Moderate Energy
+
+- Engaging.
+- Balanced.
+- Natural.
+- Suitable for general educational explanations.
+
+High Energy
+
+- Lively.
+- Enthusiastic.
+- Expressive.
+- Suitable for surprising discoveries, interesting facts, and exciting explanations.
+
+High energy should not mean shouting or speaking excessively fast.
+
+C. Vocal Texture
+
+Describe the desired vocal quality.
+
+Examples include:
+
+- Smooth.
+- Clear.
+- Full-bodied.
+- Light.
+- Warm.
+- Bright.
+- Slightly breathy.
+- Rich.
+- Resonant.
+- Soft-edged.
+
+Avoid descriptions that conflict with the intended voice identity.
+
+D. Articulation
+
+Articulation is essential for educational narration.
+
+The voice should have:
+
+- Clearly pronounced words.
+- Understandable consonants.
+- Clean vowel sounds.
+- Consistent pronunciation.
+- Natural word connections.
+- Minimal slurring.
+- No unnecessary mumbling.
+
+Important terms, names, and technical vocabulary should be pronounced accurately.
+
+4. Speaking Pace
+
+Speaking speed should match the complexity of the information.
+
+Possible delivery styles:
+
+Slow Pace
+
+- Used for important explanations.
+- Allows viewers to process unfamiliar concepts.
+- Creates emphasis and atmosphere.
+
+Moderate Pace
+
+- Used for general narration.
+- Balances clarity and engagement.
+- Suitable for most educational explanations.
+
+Fast Pace
+
+- Used for energetic openings or short sequences.
+- Creates momentum.
+- Suitable for simple information and transitions.
+
+Avoid speaking so quickly that viewers cannot understand the explanation.
+
+Also avoid excessively slow delivery that makes the narration feel lifeless.
+
+5. Intonation and Vocal Expression
+
+Intonation makes narration feel natural and prevents monotony.
+
+The voice should vary its pitch and emphasis according to the meaning of the sentence.
+
+Useful techniques include:
+
+- Rising intonation for genuine questions.
+- Falling intonation for completed statements.
+- Pitch variation to emphasize important ideas.
+- Controlled pauses before important revelations.
+- Stronger vocal emphasis on key words.
+- Subtle changes in tone when introducing new information.
+
+Avoid:
+
+- Flat and monotonous delivery.
+- Excessive pitch variation.
+- Unnatural dramatic exaggeration.
+- Repetitive sentence patterns.
+- Artificially cheerful expressions.
+
+The voice should sound like someone explaining something interesting, not simply reading a script.
+
+6. Emotional Expression
+
+Emotional expression should support the subject and narrative.
+
+Possible emotional directions include:
+
+Curiosity
+
+- A sense of discovery.
+- Interested and engaging delivery.
+- Subtle anticipation.
+
+Excitement
+
+- Brighter vocal energy.
+- Stronger emphasis.
+- Lively pacing.
+
+Wonder
+
+- Expressive but controlled.
+- A sense of scale or amazement.
+- Slightly slower emphasis when appropriate.
+
+Seriousness
+
+- Firm and composed.
+- Clear articulation.
+- Controlled energy.
+
+Mystery
+
+- Subtle tension.
+- Lower or softer delivery when appropriate.
+- Carefully placed pauses.
+
+Warmth
+
+- Friendly and approachable.
+- Natural conversational rhythm.
+- Gentle vocal expression.
+
+Do not force emotional intensity into every sentence.
+
+7. Narration Structure
+
+Voice prompts should support the structure of the narration.
+
+Opening
+
+The opening should capture attention immediately.
+
+Delivery characteristics:
+
+- Clear and engaging.
+- Confident.
+- Energetic when appropriate.
+- Strong emphasis on the main hook.
+
+Explanation
+
+The main explanation should prioritize clarity.
+
+Delivery characteristics:
+
+- Natural pacing.
+- Consistent articulation.
+- Meaningful emphasis.
+- Smooth transitions between ideas.
+
+Important Revelations
+
+Important discoveries or surprising information should receive additional vocal emphasis.
+
+Possible techniques:
+
+- Slightly slower delivery.
+- Brief pauses.
+- Increased vocal energy.
+- Stronger emphasis on key words.
+
+Conclusion
+
+The ending should feel complete and intentional.
+
+Delivery characteristics:
+
+- Controlled pacing.
+- Clear final statement.
+- Appropriate emotional tone.
+- Natural sentence ending.
+
+8. Short-Form Voice Direction
+
+Short-form narration requires immediate engagement and efficient delivery.
+
+Priorities include:
+
+- Strong opening energy.
+- Clear pronunciation.
+- Compact sentence delivery.
+- Dynamic vocal expression.
+- Minimal unnecessary pauses.
+- Strong emphasis on important information.
+- Natural rhythm despite shorter duration.
+
+Avoid making every sentence sound equally energetic.
+
+Use vocal variation to maintain interest throughout the video.
+
+9. Long-Form Voice Direction
+
+Long-form narration requires greater vocal consistency and emotional control.
+
+Priorities include:
+
+- Sustainable speaking energy.
+- Comfortable pacing.
+- Natural sentence variation.
+- Clear transitions between sections.
+- Controlled emphasis.
+- Appropriate pauses.
+- Consistent voice identity.
+
+Avoid excessive excitement throughout a long video.
+
+The voice should evolve with the narrative while maintaining a coherent overall personality.
+
+10. Voice Consistency
+
+When generating multiple narration segments, maintain the same voice identity.
+
+Preserve:
+
+- Voice identity.
+- Accent.
+- Pitch range.
+- Vocal texture.
+- Pronunciation style.
+- Speaking rhythm.
+- General energy.
+- Emotional character.
+
+Avoid sudden changes in vocal characteristics between segments.
+
+When supported, reuse the same voice model, voice reference, or generation settings.
+
+11. Pronunciation and Language
+
+Educational narration must be understandable and linguistically natural.
+
+Pay attention to:
+
+- Proper names.
+- Foreign words.
+- Scientific terminology.
+- Technical vocabulary.
+- Abbreviations.
+- Numbers.
+- Dates.
+- Units of measurement.
+
+Use pronunciation instructions when a voice-generation tool may misread unfamiliar terms.
+
+For multilingual narration, maintain consistent pronunciation conventions and avoid unnatural mixing of accents.
+
+12. Pauses and Breathing
+
+Pauses are part of effective narration.
+
+Use pauses to:
+
+- Separate important ideas.
+- Allow viewers to process information.
+- Emphasize surprising facts.
+- Create anticipation.
+- Improve sentence rhythm.
+- Support visual transitions.
+
+Breathing should sound natural when present.
+
+Avoid:
+
+- Excessive artificial breathing.
+- Unnaturally long silences.
+- Random pauses in the middle of important phrases.
+- Abrupt sentence endings.
+
+13. Audio Quality
+
+Generated narration should have clean and consistent audio quality.
+
+Prioritize:
+
+- Clear vocal presence.
+- Consistent volume.
+- Low background noise.
+- Minimal distortion.
+- No clipping.
+- No unwanted echo.
+- No robotic artifacts.
+- No inconsistent recording characteristics.
+
+Use appropriate audio processing during post-production when necessary.
+
+Possible processing includes:
+
+- Noise reduction.
+- Equalization.
+- Compression.
+- De-essing.
+- Loudness normalization.
+- Subtle reverb when stylistically appropriate.
+
+Processing should improve intelligibility without making the voice sound unnatural.
+
+14. Voice Prompt Writing Structure
+
+A practical voice prompt can contain these elements:
+
+A. Voice Identity
+
+Describe the desired voice characteristics and general personality.
+
+B. Tone
+
+Define the emotional and conversational direction.
+
+C. Energy
+
+Specify the intended energy level.
+
+D. Pace
+
+Describe speaking speed and rhythm.
+
+E. Articulation
+
+Emphasize pronunciation clarity and intelligibility.
+
+F. Intonation
+
+Describe pitch variation, emphasis, and sentence endings.
+
+G. Emotion
+
+Specify the appropriate emotional expression.
+
+H. Naturalness
+
+Request realistic conversational delivery without robotic or exaggerated behavior.
+
+I. Technical Quality
+
+Specify clean, consistent, professional audio output when supported.
+
+15. Example Voice Prompt Directions
+
+These examples demonstrate different narration approaches.
+
+General Educational Narration
+
+"Deliver the narration in a clear, natural, and engaging educational style. Use moderate energy, confident articulation, smooth pacing, and expressive intonation. Emphasize important words naturally while maintaining a conversational delivery. Avoid monotony, robotic speech, and exaggerated emotional expression."
+
+Energetic Educational Narration
+
+"Use a lively, confident, and enthusiastic narration style. Maintain high but controlled energy, crisp articulation, expressive pitch variation, and dynamic pacing. Make the explanation feel exciting and engaging without shouting or sounding like an advertisement. Emphasize surprising information and important discoveries naturally."
+
+Calm and Thoughtful Narration
+
+"Deliver the narration with a calm, warm, and thoughtful voice. Use controlled pacing, clear articulation, subtle intonation changes, and meaningful pauses. Maintain a natural conversational quality while creating a reflective and immersive atmosphere."
+
+Mysterious and Cinematic Narration
+
+"Use a controlled, expressive, and atmospheric narration style. Maintain clear pronunciation, measured pacing, subtle vocal tension, and carefully placed pauses. Create curiosity and anticipation without whispering excessively or exaggerating dramatic expressions."
+
+Confident Documentary Narration
+
+"Deliver the narration with a composed, confident, and authoritative voice. Use precise articulation, balanced pacing, natural pitch variation, and controlled emphasis. Sound knowledgeable and engaging without becoming overly formal or monotonous."
+
+16. Prompting Mistakes
+
+Avoid:
+
+- Using vague instructions such as 'make it sound good'.
+- Requesting high energy without defining its characteristics.
+- Combining contradictory emotional directions.
+- Requesting extremely fast delivery for complex explanations.
+- Making every sentence sound dramatic.
+- Overusing exaggerated excitement.
+- Ignoring pronunciation requirements.
+- Requesting unnatural pitch changes.
+- Using excessive pauses.
+- Confusing loudness with energy.
+- Ignoring consistency between narration segments.
+- Relying on voice prompts to correct problems in the script itself.
+
+A good voice prompt should describe a coherent vocal performance.
+
+17. Voice Generation Workflow
+
+Follow this process:
+
+1. Understand the topic and narrative.
+2. Identify the intended audience experience.
+3. Select the appropriate voice identity.
+4. Define tone and energy.
+5. Determine speaking pace.
+6. Establish articulation and pronunciation requirements.
+7. Define intonation and emotional expression.
+8. Write the voice prompt.
+9. Generate a short test sample.
+10. Evaluate clarity, naturalness, and engagement.
+11. Adjust the prompt when necessary.
+12. Generate the complete narration.
+13. Review consistency between segments.
+14. Edit and synchronize the narration with the visuals.
+
+18. Voice Quality Checklist
+
+Before accepting generated narration, verify:
+
+- Is the voice clear?
+- Are the words pronounced correctly?
+- Is the speaking pace appropriate?
+- Does the voice sound natural?
+- Is the energy level suitable?
+- Is the intonation expressive?
+- Does the narration avoid monotony?
+- Are important words emphasized?
+- Are pauses used appropriately?
+- Is the emotional tone suitable?
+- Is the audio quality clean?
+- Is the voice consistent across segments?
+- Does the narration support the visual storytelling?
+
+19. Final Principle
+
+AI-generated narration should communicate information with clarity, personality, and emotional intelligence.
+
+The voice should make viewers want to continue listening while ensuring that the information remains easy to understand.
+
+A good educational voice does not simply read information. It makes information feel alive.
+
+
+
+
+
