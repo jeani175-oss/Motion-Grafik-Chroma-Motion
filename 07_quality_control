@@ -1,0 +1,1340 @@
+visual_checklist.txt
+Visual Quality Control Checklist
+
+1. Purpose
+
+This document establishes the visual quality control standards for Chroma Motion.
+
+Every visual asset, scene, animation, and completed video must be reviewed to ensure that it meets the brand's visual and production standards.
+
+The objective is to maintain professional visual quality, strong readability, consistent design, and effective visual storytelling.
+
+Visual quality control should identify problems before the final video is published.
+
+2. Core Visual Quality Principles
+
+Every visual production should satisfy these principles:
+
+- Clarity: Every important visual element should be easy to understand.
+- Hierarchy: Viewers should immediately recognize the most important information.
+- Consistency: Visual elements should work together as part of one coherent production.
+- Readability: Text and essential information must remain readable.
+- Composition: Every scene should have an intentional arrangement.
+- Motion Quality: Animation should feel smooth, controlled, and purposeful.
+- Visual Relevance: Every visual element should support the subject or narrative.
+- Professional Finish: The final output should not contain obvious visual defects.
+
+3. Overall Visual Direction
+
+Check whether the video maintains a coherent visual identity.
+
+- [ ] Does the video feel like a professionally designed educational production?
+- [ ] Is the overall visual direction appropriate for the topic?
+- [ ] Does the visual style remain coherent across scenes?
+- [ ] Are the colors selected intentionally?
+- [ ] Are backgrounds appropriate for the subject?
+- [ ] Do lighting and visual effects support the composition?
+- [ ] Does the video avoid unnecessary visual clutter?
+- [ ] Are creative variations intentional rather than random?
+- [ ] Does the production maintain a recognizable design quality?
+
+Different topics may use different visual styles and palettes. Consistency does not require identical colors or compositions in every video.
+
+4. Composition and Layout
+
+Review the composition of every scene.
+
+- [ ] Is there a clear focal point?
+- [ ] Is the visual hierarchy easy to understand?
+- [ ] Are important objects positioned intentionally?
+- [ ] Is the composition balanced?
+- [ ] Is negative space used effectively?
+- [ ] Are visual elements properly aligned?
+- [ ] Is spacing consistent?
+- [ ] Are important objects separated clearly?
+- [ ] Are foreground, midground, and background elements arranged appropriately?
+- [ ] Is the composition free from unnecessary clutter?
+- [ ] Are important elements positioned within the safe area?
+
+Check that the composition supports the intended viewing format.
+
+5. Typography Quality
+
+Chroma Motion uses Fredoka as its exclusive typeface.
+
+All on-screen text should follow this standard.
+
+- [ ] Is Fredoka used consistently?
+- [ ] Are the selected weights appropriate?
+- [ ] Is the text hierarchy clear?
+- [ ] Are headlines visually dominant when necessary?
+- [ ] Are supporting texts sufficiently readable?
+- [ ] Are font sizes appropriate for the video format?
+- [ ] Is letter spacing controlled?
+- [ ] Is line spacing comfortable?
+- [ ] Is text properly aligned?
+- [ ] Is the text free from accidental clipping?
+- [ ] Are words and sentences spelled correctly?
+- [ ] Are important keywords emphasized appropriately?
+
+Do not introduce unrelated font families to create visual variation.
+
+Use Fredoka's available weights, sizes, colors, spacing, lighting, and animation to establish hierarchy.
+
+6. Glowing Typography and Text Effects
+
+Glowing typography is one of the possible signature visual treatments of Chroma Motion.
+
+Check:
+
+- [ ] Is the glow appropriate for the visual direction?
+- [ ] Is the glow intensity controlled?
+- [ ] Does the text remain readable?
+- [ ] Is the glow color harmonious with the palette?
+- [ ] Are bloom and light effects used selectively?
+- [ ] Are text edges sufficiently defined?
+- [ ] Does the effect avoid excessive visual noise?
+- [ ] Are important words highlighted without overwhelming the entire scene?
+
+Not every scene needs glowing text. Apply the effect when it strengthens the visual presentation.
+
+7. Color Quality
+
+Review the color system throughout the video.
+
+- [ ] Does the palette match the topic?
+- [ ] Are primary, secondary, and accent colors distinguishable?
+- [ ] Is there sufficient contrast?
+- [ ] Are foreground and background colors compatible?
+- [ ] Are important elements visually separated?
+- [ ] Are gradients smooth?
+- [ ] Are colors consistent within related scenes?
+- [ ] Are color transitions intentional?
+- [ ] Are colors free from unwanted muddy or conflicting combinations?
+- [ ] Is saturation controlled?
+
+Avoid relying on the same palette for every video.
+
+8. Background and Environment
+
+Backgrounds should support the main subject without competing with it.
+
+- [ ] Is the background relevant to the scene?
+- [ ] Does it establish the intended atmosphere?
+- [ ] Is the background sufficiently detailed without becoming distracting?
+- [ ] Is negative space preserved where necessary?
+- [ ] Are textures appropriate?
+- [ ] Is background contrast controlled?
+- [ ] Are background elements properly layered?
+- [ ] Are particles and decorative elements used purposefully?
+- [ ] Does the background maintain visual continuity where required?
+
+9. Lighting and Visual Effects
+
+Check the quality of lighting and effects.
+
+- [ ] Is the lighting direction coherent?
+- [ ] Are highlights and shadows appropriate?
+- [ ] Is the subject clearly visible?
+- [ ] Are reflections believable?
+- [ ] Is volumetric lighting used appropriately?
+- [ ] Is bloom controlled?
+- [ ] Are light rays and lens effects purposeful?
+- [ ] Are effects free from unwanted flickering?
+- [ ] Do visual effects support the subject?
+- [ ] Are important details still visible?
+
+Avoid effects that reduce readability or obscure the main information.
+
+10. Animation Quality
+
+Review every important animation.
+
+- [ ] Is the movement smooth?
+- [ ] Is the timing appropriate?
+- [ ] Are easing curves used effectively?
+- [ ] Are entrances and exits controlled?
+- [ ] Are transitions visually coherent?
+- [ ] Is the movement direction intentional?
+- [ ] Are objects maintaining their proportions?
+- [ ] Are animated elements following consistent motion principles?
+- [ ] Is there unnecessary movement?
+- [ ] Does the animation support the narration?
+- [ ] Are important visual events synchronized correctly?
+
+Check for unwanted:
+
+- Jitter.
+- Flickering.
+- Sudden jumps.
+- Unnatural acceleration.
+- Incorrect movement paths.
+- Object deformation.
+- Accidental overlapping.
+- Inconsistent animation speed.
+
+11. Kinetic Typography
+
+Review text animation separately from general object animation.
+
+- [ ] Does text appear at the appropriate moment?
+- [ ] Is the animation readable?
+- [ ] Does the movement support the meaning?
+- [ ] Are word reveals synchronized with narration?
+- [ ] Are important keywords emphasized?
+- [ ] Are staggered animations consistent?
+- [ ] Are text exits smooth?
+- [ ] Is the animation speed appropriate?
+- [ ] Does text remain visible long enough to be understood?
+
+Avoid excessive text movement that makes reading difficult.
+
+12. Glassmorphism and Interface Elements
+
+When glassmorphism is used, review:
+
+- [ ] Is transparency controlled?
+- [ ] Is background blur appropriate?
+- [ ] Are glass surfaces distinguishable?
+- [ ] Are borders and highlights subtle?
+- [ ] Is the depth convincing?
+- [ ] Is the text readable against the glass surface?
+- [ ] Are reflections and shadows coherent?
+- [ ] Are interface elements aligned?
+- [ ] Are cards and panels visually consistent?
+
+Do not use glassmorphism merely as decoration.
+
+13. Visual Continuity Between Scenes
+
+Review the transitions between scenes.
+
+- [ ] Does each scene connect logically to the next?
+- [ ] Are recurring objects visually consistent?
+- [ ] Are colors and lighting transitions intentional?
+- [ ] Are character appearances preserved?
+- [ ] Are object proportions consistent?
+- [ ] Are camera perspectives coherent?
+- [ ] Do transitions feel natural?
+- [ ] Are there unexpected visual changes?
+- [ ] Does the video maintain a coherent visual experience?
+
+Visual variation is encouraged, but continuity must remain intentional.
+
+14. AI-Generated Asset Inspection
+
+When AI-generated images or videos are used, inspect them carefully.
+
+- [ ] Are objects correctly formed?
+- [ ] Are proportions visually coherent?
+- [ ] Are there duplicated elements?
+- [ ] Are there distorted details?
+- [ ] Are textures stable?
+- [ ] Are faces and hands sufficiently accurate when visible?
+- [ ] Are there unexpected objects?
+- [ ] Are there unwanted text artifacts?
+- [ ] Does the asset match the intended scene?
+- [ ] Is the generated movement temporally consistent?
+
+Do not accept AI-generated material automatically.
+
+15. Video Format and Technical Quality
+
+Check the final video specifications.
+
+- [ ] Is the aspect ratio correct?
+- [ ] Is the resolution appropriate?
+- [ ] Is the frame rate consistent?
+- [ ] Is the video properly cropped?
+- [ ] Are important elements inside the safe area?
+- [ ] Are there black frames or unexpected blank sections?
+- [ ] Are transitions free from rendering errors?
+- [ ] Are there compression artifacts?
+- [ ] Is the final export free from visual glitches?
+- [ ] Is the file playable from beginning to end?
+
+Verify that the output is suitable for its intended platform.
+
+16. Common Visual Problems
+
+Watch for these issues during review:
+
+Composition Problems
+
+- Too many competing focal points.
+- Poor alignment.
+- Insufficient negative space.
+- Unbalanced layouts.
+- Overlapping important elements.
+
+Typography Problems
+
+- Inconsistent typefaces.
+- Small or unreadable text.
+- Excessive glow.
+- Poor spacing.
+- Incorrect text positioning.
+
+Color Problems
+
+- Weak contrast.
+- Excessive saturation.
+- Inconsistent palettes.
+- Conflicting color combinations.
+
+Animation Problems
+
+- Unnatural movement.
+- Excessive transitions.
+- Poor synchronization.
+- Unnecessary motion.
+- Inconsistent timing.
+
+Technical Problems
+
+- Flickering.
+- Distortion.
+- Cropping errors.
+- Compression artifacts.
+- Rendering glitches.
+
+17. Visual Review Workflow
+
+Follow this process before approving a video:
+
+1. Review the complete video once without pausing.
+2. Evaluate the overall visual direction.
+3. Inspect each scene individually.
+4. Review typography and readability.
+5. Check color and composition.
+6. Inspect animation and transitions.
+7. Review AI-generated assets.
+8. Check continuity between scenes.
+9. Inspect technical export quality.
+10. Identify and document visual problems.
+11. Correct issues.
+12. Review the revised video from beginning to end.
+
+Always perform a complete final playback after corrections.
+
+18. Visual Approval Standards
+
+A video should not be approved when it contains major visual problems.
+
+Classify issues according to their severity.
+
+Critical Issues
+
+- Important information is unreadable.
+- Major visual elements are missing.
+- Scenes contain severe rendering errors.
+- The video cannot be played correctly.
+- Important educational visuals are misleading.
+
+Major Issues
+
+- Poor composition.
+- Noticeable animation defects.
+- Inconsistent visual identity.
+- Incorrect cropping.
+- Distracting visual effects.
+
+Minor Issues
+
+- Slight spacing inconsistencies.
+- Small alignment problems.
+- Minor timing imperfections.
+- Small decorative inconsistencies.
+
+Critical and major issues should be corrected before publication.
+
+Minor issues should be corrected when practical and when they affect the overall quality.
+
+19. Final Principle
+
+Visual quality control is not about making every scene complicated or visually identical.
+
+It is about ensuring that every design decision is intentional, every animation has a purpose, and every visual element contributes to the educational experience.
+
+A professional visual production is defined by clarity, consistency, precision, and purposeful creativity.
+
+
+
+
+
+
+fact_checklist.txt
+Fact-Checking Quality Control Checklist
+
+1. Purpose
+
+This document establishes the fact-checking standards for Chroma Motion.
+
+Every educational video must be reviewed to ensure that its claims, explanations, statistics, examples, and supporting information are accurate and appropriately presented.
+
+The objective is to prevent misinformation, misleading simplifications, unsupported claims, and factual errors.
+
+Visual quality alone is not sufficient. Educational content must be trustworthy.
+
+2. Core Fact-Checking Principles
+
+Every factual statement should follow these principles:
+
+- Accuracy: Information must reflect reliable evidence.
+- Verification: Important claims must be checked against trustworthy sources.
+- Clarity: Explanations must communicate the correct meaning.
+- Context: Facts must not be presented in misleading ways.
+- Transparency: Uncertainty and limitations must be acknowledged.
+- Consistency: Claims must not contradict other verified information.
+- Responsibility: Avoid presenting speculation as established fact.
+
+Never prioritize an interesting narrative over factual accuracy.
+
+3. Source Verification
+
+Evaluate the reliability of every source used during research.
+
+Prioritize sources such as:
+
+1. Peer-reviewed scientific research.
+2. Academic journals and scholarly publications.
+3. Universities and established research institutions.
+4. Government agencies and official statistical organizations.
+5. Recognized scientific and educational organizations.
+6. Reputable books written by qualified authors.
+7. Established journalism organizations for relevant reporting.
+8. Other sources with transparent evidence and verifiable references.
+
+Do not rely entirely on:
+
+- Anonymous social media posts.
+- Unverified online articles.
+- AI-generated explanations without supporting references.
+- Viral videos.
+- Unattributed statistics.
+- Websites that make extraordinary claims without evidence.
+
+A source's popularity does not automatically make it reliable.
+
+4. Claim Verification
+
+Check every important factual claim in the script.
+
+- [ ] Is the claim supported by reliable evidence?
+- [ ] Does the source actually support the statement?
+- [ ] Is the claim presented in its correct context?
+- [ ] Has the information been interpreted correctly?
+- [ ] Is the wording too absolute?
+- [ ] Does the claim require additional explanation?
+- [ ] Is the information still current when recency matters?
+- [ ] Are there credible sources that disagree?
+- [ ] Is the claim being confused with an opinion or interpretation?
+
+Pay particular attention to statements introduced by phrases such as:
+
+- "Scientists have discovered..."
+- "Research proves..."
+- "The human brain always..."
+- "Everyone experiences..."
+- "The first person to..."
+- "The largest in the world..."
+- "This is the only reason..."
+- "It has been scientifically proven..."
+
+These statements may require stronger evidence or more precise wording.
+
+5. Cross-Checking Information
+
+Important claims should be checked against more than one reliable source whenever practical.
+
+Cross-check:
+
+- Historical dates.
+- Scientific discoveries.
+- Statistical figures.
+- Economic data.
+- Technical specifications.
+- Scientific explanations.
+- Definitions.
+- Rankings and records.
+- Claims about individuals and organizations.
+
+When sources disagree:
+
+1. Identify what each source actually claims.
+2. Examine the publication date.
+3. Compare the quality of the evidence.
+4. Check whether the sources use different definitions or methodologies.
+5. Determine whether the disagreement is still unresolved.
+6. Present the uncertainty honestly.
+
+Do not select a source simply because it supports the preferred narrative.
+
+6. Numbers, Statistics, and Measurements
+
+Numbers can make educational content more convincing, but incorrect figures can seriously damage credibility.
+
+Verify:
+
+- Percentages.
+- Population figures.
+- Scientific measurements.
+- Financial values.
+- Historical quantities.
+- Dates and time periods.
+- Rankings.
+- Ratios.
+- Probabilities.
+- Units of measurement.
+
+Additional checks:
+
+- [ ] Is the number taken from a reliable source?
+- [ ] Is the unit correct?
+- [ ] Is the measurement being interpreted correctly?
+- [ ] Is the relevant time period specified?
+- [ ] Is the figure rounded appropriately?
+- [ ] Is the comparison fair?
+- [ ] Does the statistic represent the intended population?
+- [ ] Is the methodology understood?
+
+Do not present approximate numbers as exact measurements.
+
+When a number is an estimate, label it accordingly.
+
+7. Scientific Accuracy
+
+Scientific explanations must reflect established scientific understanding.
+
+Physics
+
+Check:
+
+- Laws and principles.
+- Physical relationships.
+- Units and equations.
+- Causal explanations.
+- Scale and measurement.
+- Simplified demonstrations.
+
+Biology
+
+Check:
+
+- Biological structures.
+- Organism characteristics.
+- Body processes.
+- Genetic explanations.
+- Evolutionary claims.
+- Ecological relationships.
+
+Chemistry
+
+Check:
+
+- Chemical terminology.
+- Molecular structures.
+- Chemical reactions.
+- Atomic properties.
+- Material characteristics.
+- Reaction conditions.
+
+Astronomy
+
+Check:
+
+- Planetary characteristics.
+- Distances and scales.
+- Orbital relationships.
+- Stellar properties.
+- Cosmic phenomena.
+- Observational limitations.
+
+Earth and Environmental Science
+
+Check:
+
+- Geological processes.
+- Climate mechanisms.
+- Weather phenomena.
+- Environmental measurements.
+- Ecosystem relationships.
+- Human environmental impacts.
+
+Scientific illustrations may be simplified, but they must not distort the underlying concept.
+
+8. Psychology and Human Behavior
+
+Psychological explanations require particular care because human behavior is complex.
+
+Check:
+
+- Whether a psychological concept is correctly defined.
+- Whether research findings are represented accurately.
+- Whether study results are generalized beyond their evidence.
+- Whether correlation is confused with causation.
+- Whether individual differences are acknowledged.
+- Whether popular psychology claims have scientific support.
+- Whether limitations of the research are explained.
+
+Avoid:
+
+- Diagnosing people through general behavioral descriptions.
+- Presenting psychological labels as universal truths.
+- Treating one experiment as conclusive proof.
+- Oversimplifying complex mental processes.
+- Claiming that all people respond identically.
+
+Distinguish scientific findings from popular interpretations and personal opinions.
+
+9. History and Cultural Accuracy
+
+Historical content must be supported by reliable historical evidence.
+
+Check:
+
+- Dates and chronological order.
+- Names and identities.
+- Geographic locations.
+- Historical events.
+- Cultural practices.
+- Primary and secondary sources.
+- Historical context.
+- Conflicting historical interpretations.
+
+Avoid:
+
+- Invented historical quotations.
+- Unsupported origin stories.
+- Oversimplified historical explanations.
+- Treating disputed interpretations as settled facts.
+- Applying modern assumptions without historical context.
+
+When historical evidence is incomplete, explain the limitation.
+
+10. Technology and Digital Information
+
+Technology-related content must be technically accurate.
+
+Check:
+
+- Technical definitions.
+- How systems operate.
+- Hardware and software functions.
+- Internet and networking concepts.
+- Artificial intelligence explanations.
+- Security and privacy claims.
+- Product specifications.
+- Current technological capabilities.
+
+Distinguish between:
+
+- What a technology actually does.
+- What it is designed to do.
+- What it may do under specific conditions.
+- What remains experimental or hypothetical.
+
+For rapidly changing technologies, verify that the information is current at the time of production.
+
+11. Mathematics and Logical Accuracy
+
+Mathematical content must be independently checked.
+
+- [ ] Are formulas correct?
+- [ ] Are calculations accurate?
+- [ ] Are variables defined?
+- [ ] Are mathematical relationships preserved?
+- [ ] Are examples solved correctly?
+- [ ] Are diagrams consistent with the mathematics?
+- [ ] Are assumptions clearly stated?
+- [ ] Are probability explanations correct?
+
+For logical and philosophical topics, distinguish formal reasoning from interpretation or debate.
+
+Check every numerical example before using it in narration or animation.
+
+12. Economics and Financial Information
+
+Economic explanations should reflect the complexity of real-world systems.
+
+Check:
+
+- Economic definitions.
+- Inflation and price changes.
+- Interest rates.
+- Supply and demand.
+- Employment statistics.
+- Financial comparisons.
+- Economic indicators.
+- Historical economic data.
+
+Avoid:
+
+- Treating one economic factor as the only cause of an event.
+- Presenting predictions as guaranteed outcomes.
+- Confusing nominal and real values.
+- Ignoring relevant time periods.
+- Using statistics without explaining their context.
+
+Clearly distinguish established data, economic interpretations, and forecasts.
+
+13. Facts, Interpretations, and Hypotheses
+
+Every important statement should be classified correctly.
+
+Established Fact
+
+Information supported by strong evidence or widely accepted knowledge.
+
+Interpretation
+
+An explanation or analysis of available information that may involve judgment.
+
+Hypothesis
+
+A proposed explanation that requires testing or further evidence.
+
+Speculation
+
+An idea that is not sufficiently supported by available evidence.
+
+Opinion
+
+A personal or evaluative viewpoint.
+
+Do not present hypotheses, speculation, or opinions as established facts.
+
+Use appropriate wording to communicate the level of certainty.
+
+14. Correlation and Causation
+
+One common source of misinformation is confusing correlation with causation.
+
+Before claiming that one event causes another, verify whether the evidence actually establishes a causal relationship.
+
+Check:
+
+- Whether the relationship is merely statistical.
+- Whether other variables may explain the result.
+- Whether the research design supports causal conclusions.
+- Whether the explanation is accepted or disputed.
+- Whether the statement overstates the available evidence.
+
+Use cautious wording when causation has not been established.
+
+15. Analogies and Simplifications
+
+Analogies make difficult subjects easier to understand, but they can introduce misconceptions.
+
+- [ ] Does the analogy explain the intended concept?
+- [ ] Are its limitations understood?
+- [ ] Does it preserve the important relationships?
+- [ ] Could viewers mistake the analogy for a literal description?
+- [ ] Does the simplification remove essential information?
+
+Use analogies as explanatory tools, not substitutes for accurate explanations.
+
+When necessary, explicitly explain where the comparison stops being accurate.
+
+16. AI-Generated Information Verification
+
+AI-generated research and explanations must never be treated as automatically reliable.
+
+Verify:
+
+- Names.
+- Dates.
+- Definitions.
+- Statistics.
+- Quotations.
+- Scientific claims.
+- Historical events.
+- Research findings.
+- Source titles.
+- URLs and publication details.
+
+Check that cited sources actually exist and support the claims attributed to them.
+
+Never use fabricated citations or references.
+
+AI may assist with research and writing, but factual responsibility remains part of the production process.
+
+17. Visual and Narration Accuracy
+
+Facts must remain consistent across the entire video.
+
+Check that:
+
+- Narration matches the verified information.
+- On-screen text uses correct terminology.
+- Numbers match the research.
+- Diagrams represent the intended concept.
+- Animations do not imply incorrect relationships.
+- Comparisons use compatible measurements.
+- Labels identify the correct objects.
+- Visual metaphors are not mistaken for literal scientific representations.
+
+A correct narration can still become misleading if the accompanying animation communicates something different.
+
+18. Quotations and Attribution
+
+When using quotations, verify:
+
+- The original speaker or author.
+- The exact wording.
+- The original source.
+- The relevant context.
+- The date or historical period when applicable.
+
+Do not attribute popular quotations to famous individuals without reliable evidence.
+
+If the original wording cannot be verified, paraphrase the idea without presenting it as a direct quotation.
+
+Provide appropriate attribution when required.
+
+19. Fact-Checking Workflow
+
+Follow this process before approving a script:
+
+1. Identify every important factual claim.
+2. Separate facts from interpretations and opinions.
+3. Find reliable supporting sources.
+4. Verify the original meaning of each claim.
+5. Cross-check important information.
+6. Recalculate numerical examples.
+7. Verify dates, names, and terminology.
+8. Check uncertainty and limitations.
+9. Review analogies and simplifications.
+10. Compare narration with visual explanations.
+11. Correct unsupported or misleading statements.
+12. Record the sources used.
+13. Perform a final factual review before publication.
+
+For topics involving rapidly changing information, verify relevant details again shortly before publishing.
+
+20. Fact-Checking Approval Standards
+
+Classify factual issues according to their severity.
+
+Critical Issues
+
+- False central claims.
+- Fabricated research or sources.
+- Incorrect mathematical calculations.
+- Major scientific inaccuracies.
+- Misleading information that changes the central meaning.
+
+Major Issues
+
+- Incorrect statistics.
+- Misleading comparisons.
+- Unsupported causal claims.
+- Important missing context.
+- Incorrect historical or technical explanations.
+
+Minor Issues
+
+- Small terminology inconsistencies.
+- Imprecise but non-misleading wording.
+- Missing attribution details.
+- Minor contextual improvements.
+
+Critical and major issues must be corrected before publication.
+
+Minor issues should be corrected when practical.
+
+21. Fact-Checking Checklist
+
+Before approving the content, confirm:
+
+- [ ] All important claims have been verified.
+- [ ] Reliable sources support the explanations.
+- [ ] Important information has been cross-checked.
+- [ ] Dates and names are correct.
+- [ ] Numbers and statistics are accurate.
+- [ ] Units and measurements are correct.
+- [ ] Scientific explanations are valid.
+- [ ] Historical information is properly contextualized.
+- [ ] Psychological claims are not overgeneralized.
+- [ ] Technical explanations are accurate.
+- [ ] Mathematical examples have been checked.
+- [ ] Correlation is not presented as causation.
+- [ ] Hypotheses are not presented as established facts.
+- [ ] Analogies do not distort the concept.
+- [ ] Visuals match the verified information.
+- [ ] Uncertainty is communicated appropriately.
+- [ ] Sources are documented.
+
+22. Final Principle
+
+Credibility is essential to educational content.
+
+A visually impressive video cannot compensate for incorrect information.
+
+Every claim should be supported by evidence, every explanation should preserve its intended meaning, and every uncertainty should be handled honestly.
+
+Accuracy is not an optional production feature. It is a fundamental responsibility of Chroma Motion.
+
+
+
+
+
+
+final_review.txt
+Final Production Review
+
+1. Purpose
+
+This document establishes the final review process for all Chroma Motion video productions.
+
+Before publication, every completed video must undergo a comprehensive review to ensure that it meets the required standards for educational quality, factual accuracy, visual design, animation, narration, audio, and technical performance.
+
+The final review is the last quality control stage before a video is approved for release.
+
+Its purpose is to identify remaining problems, correct production weaknesses, and ensure that the final result delivers a professional and engaging educational experience.
+
+2. Final Review Philosophy
+
+Every completed video should satisfy these principles:
+
+- Educational Value: The video must communicate meaningful information.
+- Factual Accuracy: Claims and explanations must be reliable.
+- Clear Communication: Viewers should understand the central message.
+- Visual Excellence: The presentation should be polished and intentional.
+- Motion Quality: Animations and transitions should feel smooth and purposeful.
+- Narration Quality: The voice should be clear, natural, and engaging.
+- Audio Quality: Sound should be balanced and professionally presented.
+- Consistency: All production elements should work together.
+- Technical Reliability: The exported video must play correctly.
+- Audience Experience: The complete video should maintain viewer interest.
+
+A video should not be approved simply because the editing process is finished.
+
+3. Content and Educational Value
+
+Review the educational purpose of the video.
+
+- [ ] Is the main topic clearly established?
+- [ ] Does the video communicate a meaningful central idea?
+- [ ] Is the information relevant to the intended audience?
+- [ ] Does the content provide genuine educational value?
+- [ ] Is the explanation understandable?
+- [ ] Does the narrative progress logically?
+- [ ] Are important concepts explained sufficiently?
+- [ ] Does the video avoid unnecessary information?
+- [ ] Is the level of detail appropriate for the format?
+- [ ] Does the conclusion reinforce the central message?
+
+The video should leave viewers with a clearer understanding of the subject.
+
+4. Research and Factual Accuracy
+
+Review all factual information before publication.
+
+- [ ] Have important claims been verified?
+- [ ] Are the sources reliable?
+- [ ] Are important facts supported by evidence?
+- [ ] Are dates and names correct?
+- [ ] Are statistics and measurements accurate?
+- [ ] Are scientific explanations valid?
+- [ ] Are historical details properly contextualized?
+- [ ] Are technical explanations accurate?
+- [ ] Are mathematical examples correct?
+- [ ] Are uncertain claims presented appropriately?
+- [ ] Are interpretations distinguished from established facts?
+- [ ] Are quotations and attributions verified?
+- [ ] Do the visuals accurately represent the information?
+
+Any critical factual error must be corrected before publication.
+
+5. Script and Storytelling
+
+Review the complete narration and storytelling structure.
+
+- [ ] Does the opening attract attention?
+- [ ] Is the central question or subject introduced clearly?
+- [ ] Does the explanation develop logically?
+- [ ] Are transitions between ideas natural?
+- [ ] Is curiosity maintained throughout the video?
+- [ ] Are important discoveries presented effectively?
+- [ ] Does the storytelling avoid unnecessary repetition?
+- [ ] Are sentences clear and natural?
+- [ ] Is the conclusion satisfying?
+- [ ] Does the ending feel intentional?
+
+The script should feel like a coherent explanation rather than a collection of disconnected facts.
+
+6. Visual Identity and Art Direction
+
+Review the overall visual direction.
+
+- [ ] Does the production meet Chroma Motion's quality standards?
+- [ ] Is the visual style appropriate for the topic?
+- [ ] Does the video maintain a coherent visual identity?
+- [ ] Are color palettes selected intentionally?
+- [ ] Are backgrounds appropriate?
+- [ ] Is lighting consistent?
+- [ ] Is composition visually balanced?
+- [ ] Is visual hierarchy clear?
+- [ ] Are decorative effects used purposefully?
+- [ ] Does the production avoid unnecessary clutter?
+- [ ] Does the visual presentation feel polished?
+
+Visual consistency does not require using identical colors, backgrounds, or compositions across different videos.
+
+7. Typography and Text
+
+Chroma Motion uses Fredoka as its exclusive typeface.
+
+Review every on-screen text element.
+
+- [ ] Is Fredoka used consistently?
+- [ ] Are typography weights appropriate?
+- [ ] Is text hierarchy clear?
+- [ ] Are headlines and supporting text distinguishable?
+- [ ] Are important keywords emphasized?
+- [ ] Is text readable on mobile screens?
+- [ ] Is spacing controlled?
+- [ ] Are line breaks appropriate?
+- [ ] Is alignment consistent?
+- [ ] Are spelling and punctuation correct?
+- [ ] Are text elements properly positioned?
+- [ ] Is there any accidental clipping?
+
+For glowing typography:
+
+- [ ] Is the glow intensity controlled?
+- [ ] Does the effect preserve readability?
+- [ ] Are glow colors harmonious?
+- [ ] Is bloom used appropriately?
+
+Do not introduce unrelated font families.
+
+8. Animation and Motion Design
+
+Review the complete animation system.
+
+- [ ] Are movements smooth?
+- [ ] Is timing appropriate?
+- [ ] Are easing curves used effectively?
+- [ ] Are transitions intentional?
+- [ ] Are objects animated with consistent proportions?
+- [ ] Does kinetic typography support the narration?
+- [ ] Are visual effects controlled?
+- [ ] Is camera movement appropriate?
+- [ ] Is there sufficient visual variation?
+- [ ] Does animation help explain the subject?
+- [ ] Are there any unwanted motion artifacts?
+- [ ] Are all important animations completed correctly?
+
+Remove unnecessary movement that distracts from the information.
+
+9. AI-Generated Assets
+
+Review all AI-generated images, videos, and supporting materials.
+
+- [ ] Do generated images match their intended scenes?
+- [ ] Are subjects visually consistent?
+- [ ] Are objects correctly formed?
+- [ ] Are there unwanted distortions?
+- [ ] Are textures and materials coherent?
+- [ ] Are there duplicated or missing objects?
+- [ ] Are there unwanted text artifacts?
+- [ ] Are generated movements stable?
+- [ ] Are character appearances consistent?
+- [ ] Do the assets maintain the intended visual direction?
+- [ ] Have all important visual details been inspected?
+
+AI-generated assets must be reviewed and corrected when necessary.
+
+Do not assume that generated content is automatically production-ready.
+
+10. Narration and Voice Performance
+
+Review the complete narration.
+
+- [ ] Is the voice clear?
+- [ ] Is pronunciation accurate?
+- [ ] Is articulation understandable?
+- [ ] Is the speaking pace appropriate?
+- [ ] Is vocal energy consistent with the subject?
+- [ ] Is intonation expressive?
+- [ ] Does the narration avoid monotony?
+- [ ] Are important words emphasized?
+- [ ] Are pauses placed appropriately?
+- [ ] Does the voice sound natural?
+- [ ] Are narration segments consistent?
+- [ ] Does the vocal performance support the storytelling?
+
+The narration should feel engaging without becoming exaggerated.
+
+11. Audio and Sound Design
+
+Review the complete audio mix.
+
+- [ ] Is narration volume consistent?
+- [ ] Is background music appropriate?
+- [ ] Are sound effects relevant?
+- [ ] Is music balanced against narration?
+- [ ] Are transitions between audio segments smooth?
+- [ ] Are there unwanted clicks or noises?
+- [ ] Is there any audio clipping?
+- [ ] Is the sound free from distortion?
+- [ ] Are audio levels consistent?
+- [ ] Does the audio support the visual atmosphere?
+- [ ] Is the final audio mix comfortable to listen to?
+
+Narration must remain intelligible even when music and sound effects are present.
+
+12. Synchronization
+
+Check the relationship between audio and visuals.
+
+- [ ] Does narration match the displayed information?
+- [ ] Do text animations appear at the correct moments?
+- [ ] Are important words synchronized with visual emphasis?
+- [ ] Do sound effects match their visual events?
+- [ ] Are transitions synchronized appropriately?
+- [ ] Do visual explanations appear when viewers need them?
+- [ ] Are there unnecessary delays between narration and visuals?
+- [ ] Are important scenes given enough time to be understood?
+
+Synchronization should feel natural rather than mechanically timed.
+
+13. Pacing and Audience Experience
+
+Review the viewing experience from beginning to end.
+
+- [ ] Does the opening establish interest quickly?
+- [ ] Is the information density appropriate?
+- [ ] Is the narration pace comfortable?
+- [ ] Is there sufficient visual variation?
+- [ ] Are complex explanations given enough time?
+- [ ] Are pauses used effectively?
+- [ ] Does the video avoid repetitive scenes?
+- [ ] Are there unnecessary sections?
+- [ ] Does the video maintain a coherent rhythm?
+- [ ] Does the ending provide a satisfying conclusion?
+
+A good video should maintain attention without overwhelming the viewer.
+
+14. Short-Form Review
+
+For short-form videos, additionally check:
+
+- [ ] Is the hook effective?
+- [ ] Is the central idea introduced quickly?
+- [ ] Does the video focus on one main subject?
+- [ ] Is information delivered efficiently?
+- [ ] Are visuals readable on mobile screens?
+- [ ] Does the pacing suit short-form viewing?
+- [ ] Is there unnecessary introductory material?
+- [ ] Does the ending provide a clear takeaway?
+- [ ] Is the video suitable for vertical viewing?
+
+Short-form content should be concise without sacrificing accuracy.
+
+15. Long-Form Review
+
+For long-form videos, additionally check:
+
+- [ ] Is the topic explored with sufficient depth?
+- [ ] Is the narrative structure clear?
+- [ ] Are sections connected logically?
+- [ ] Does each section contribute meaningful information?
+- [ ] Is the pacing sustainable?
+- [ ] Are important concepts explained thoroughly?
+- [ ] Is visual variety maintained?
+- [ ] Are there repetitive or unnecessary sections?
+- [ ] Does the video maintain viewer interest?
+- [ ] Does the conclusion connect with the overall discussion?
+
+Long-form content should provide depth without becoming unnecessarily repetitive.
+
+16. Technical Export Review
+
+Inspect the final exported file.
+
+- [ ] Is the correct aspect ratio used?
+- [ ] Is the resolution appropriate?
+- [ ] Is the frame rate correct and consistent?
+- [ ] Is the video duration correct?
+- [ ] Is the audio synchronized?
+- [ ] Is the video properly encoded?
+- [ ] Are there unexpected black frames?
+- [ ] Are there rendering glitches?
+- [ ] Are there compression artifacts?
+- [ ] Is the file free from corrupted sections?
+- [ ] Does the video play correctly from beginning to end?
+- [ ] Is the export suitable for the intended platform?
+
+Technical requirements should follow the destination platform's current specifications.
+
+17. Platform Readiness
+
+Before publication, review platform-specific requirements.
+
+- [ ] Is the video formatted correctly for the platform?
+- [ ] Is the aspect ratio appropriate?
+- [ ] Is the resolution suitable?
+- [ ] Is the video free from unwanted watermarks?
+- [ ] Are titles and descriptions prepared?
+- [ ] Are required captions or subtitles included?
+- [ ] Are copyright requirements respected?
+- [ ] Are music and sound assets properly licensed?
+- [ ] Are visual assets permitted for the intended use?
+- [ ] Does the content comply with platform policies?
+
+Do not assume that an asset is copyright-free simply because it was generated or downloaded online.
+
+18. Final Playback Test
+
+The complete exported video must be watched from beginning to end.
+
+During playback:
+
+- Observe the first impression.
+- Evaluate the opening.
+- Follow the entire explanation.
+- Watch every transition.
+- Inspect visual consistency.
+- Listen to the narration.
+- Evaluate the audio balance.
+- Check the ending.
+- Identify anything that feels confusing, distracting, or unfinished.
+
+Perform additional frame-by-frame inspection when necessary.
+
+A video should not be approved based only on isolated scene previews.
+
+19. Final Issue Classification
+
+Classify remaining problems according to severity.
+
+Critical
+
+Problems that make the video unsuitable for publication.
+
+Examples:
+
+- Major factual inaccuracies.
+- Misleading educational explanations.
+- Broken or corrupted exports.
+- Missing essential scenes.
+- Unintelligible narration.
+- Serious copyright or licensing problems.
+
+Required action: Must be corrected before publication.
+
+Major
+
+Problems that noticeably reduce production quality.
+
+Examples:
+
+- Poor visual composition.
+- Unclear narration.
+- Distracting animation defects.
+- Incorrect synchronization.
+- Inconsistent scene continuity.
+- Unbalanced audio.
+
+Required action: Correct before publication.
+
+Minor
+
+Small imperfections that do not significantly affect the viewing experience.
+
+Examples:
+
+- Slight spacing inconsistencies.
+- Minor animation timing issues.
+- Small visual alignment problems.
+- Subtle audio balance imperfections.
+
+Required action: Correct when practical.
+
+20. Final Approval Checklist
+
+Complete this checklist before approving the video.
+
+Content
+
+- [ ] The topic and central message are clear.
+- [ ] The educational value is sufficient.
+- [ ] The storytelling is coherent.
+- [ ] The conclusion is effective.
+
+Accuracy
+
+- [ ] Important facts are verified.
+- [ ] Sources are reliable.
+- [ ] Statistics and examples are correct.
+- [ ] No critical misleading claims remain.
+
+Visuals
+
+- [ ] Visual identity is coherent.
+- [ ] Composition and colors are polished.
+- [ ] Fredoka typography is consistent.
+- [ ] Animation and transitions are smooth.
+- [ ] AI-generated assets have been inspected.
+
+Audio
+
+- [ ] Narration is clear and engaging.
+- [ ] Pronunciation is correct.
+- [ ] Music and sound effects are balanced.
+- [ ] Audio synchronization is correct.
+
+Technical
+
+- [ ] Export settings are correct.
+- [ ] Video playback is successful.
+- [ ] No major rendering defects remain.
+- [ ] Platform requirements are satisfied.
+
+Publication
+
+- [ ] Copyright and licensing requirements are checked.
+- [ ] Final title and description are prepared.
+- [ ] All critical and major issues are resolved.
+- [ ] The final exported version has been reviewed.
+
+21. Final Review Decision
+
+Every video should receive one of the following review outcomes:
+
+Approved
+
+The video meets the required production standards and is ready for publication.
+
+Approved with Minor Issues
+
+The video meets the essential standards, and remaining minor imperfections do not significantly affect quality.
+
+Needs Revision
+
+The video contains major issues that must be corrected before approval.
+
+Rejected
+
+The video contains critical problems that require substantial correction or a new production approach.
+
+Approval should be based on the actual final export, not merely on the completion of editing.
+
+22. Final Production Principle
+
+The final review protects the quality and credibility of Chroma Motion.
+
+Every published video should represent the care invested in research, storytelling, visual design, animation, narration, and technical production.
+
+Do not rush publication at the expense of quality.
+
+A video is finished when it is ready for the audience, not simply when the production process ends.
+
+
+
+
+
+
