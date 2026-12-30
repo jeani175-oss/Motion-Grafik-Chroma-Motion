@@ -1,1 +1,435 @@
-dhhh
+color_system.txt
+CHROMA MOTION — COLOR SYSTEM
+
+1. COLOR PHILOSOPHY
+
+Color is a fundamental part of Chroma Motion's visual storytelling.
+
+Every video should have a deliberate color identity that supports its subject, atmosphere, emotional tone, and visual composition.
+
+Colors must be selected based on the topic rather than following a fixed brand palette.
+
+Chroma Motion does not rely on one permanent combination of colors.
+
+2. COLOR ADAPTABILITY
+
+Each topic is allowed to have its own unique color palette.
+
+The palette may change between videos depending on:
+
+- Subject matter.
+- Emotional atmosphere.
+- Visual concept.
+- Environmental context.
+- Artistic direction.
+- Intended audience experience.
+
+Do not force every video to use pink, purple, cyan, or blue.
+
+Explore a broad range of colors and combinations.
+
+3. COLOR PALETTE DIRECTIONS
+
+Use the following as creative references, not mandatory restrictions.
+
+SCIENCE AND TECHNOLOGY
+
+Possible palettes:
+
+- Deep navy and electric blue.
+- Black and luminous cyan.
+- Silver and ice blue.
+- Emerald and dark green.
+- Violet and ultraviolet.
+- Graphite and amber.
+
+PSYCHOLOGY AND HUMAN BEHAVIOR
+
+Possible palettes:
+
+- Deep burgundy and muted red.
+- Midnight blue and soft violet.
+- Warm beige and muted brown.
+- Charcoal and crimson.
+- Desaturated green and cream.
+
+PHILOSOPHY AND ABSTRACT CONCEPTS
+
+Possible palettes:
+
+- Black and antique gold.
+- Deep indigo and silver.
+- Charcoal and muted bronze.
+- Dark brown and ivory.
+- Monochromatic gray.
+
+NATURE AND ENVIRONMENT
+
+Possible palettes:
+
+- Forest green and moss.
+- Sage and warm cream.
+- Earth brown and golden yellow.
+- Ocean blue and turquoise.
+- Soft floral pink and muted green.
+
+ART AND DESIGN
+
+Possible palettes:
+
+- Vibrant primary colors.
+- Muted pastel combinations.
+- Warm monochromatic palettes.
+- High-contrast complementary colors.
+- Experimental gradients.
+
+HISTORY AND CULTURE
+
+Possible palettes:
+
+- Antique gold and dark brown.
+- Sepia and ivory.
+- Bronze and deep burgundy.
+- Stone gray and muted blue.
+- Historical parchment tones.
+
+These examples must not limit new creative combinations.
+
+4. COLOR HIERARCHY
+
+Every scene should establish a clear relationship between colors.
+
+Use a balanced color hierarchy:
+
+1. PRIMARY COLOR
+   The dominant color that establishes the visual atmosphere.
+
+2. SECONDARY COLOR
+   Supports the primary color and adds visual variation.
+
+3. ACCENT COLOR
+   Highlights important information, objects, or typography.
+
+4. NEUTRAL COLOR
+   Provides contrast, balance, and visual breathing room.
+
+Not every scene needs all four categories.
+
+5. BACKGROUND AND CONTRAST
+
+Background colors must provide sufficient contrast for the main visual elements.
+
+Dark backgrounds may use luminous text and brighter objects.
+
+Light backgrounds may use darker typography, subtle shadows, and controlled highlights.
+
+Avoid combinations that make important text difficult to read.
+
+Maintain strong readability across different display sizes.
+
+6. GLOW AND LIGHT COLOR
+
+Glowing elements should use colors that complement the overall palette.
+
+Glow may be applied to:
+
+- Headlines.
+- Important keywords.
+- Geometric objects.
+- Scientific diagrams.
+- Interface elements.
+- Important focal points.
+- Selected decorative elements.
+
+Use controlled glow rather than applying identical luminous effects to every object.
+
+Glow intensity should depend on the visual hierarchy.
+
+Avoid excessive bloom, color bleeding, and washed-out typography.
+
+7. GRADIENT SYSTEM
+
+Gradients may be used to create depth, atmosphere, and visual transitions.
+
+Possible treatments include:
+
+- Linear gradients.
+- Radial gradients.
+- Multi-color gradients.
+- Atmospheric gradients.
+- Subtle luminous gradients.
+- Gradient overlays.
+- Soft color transitions.
+
+Gradients should feel intentional and harmonious.
+
+Avoid random color combinations that weaken the composition.
+
+8. COLOR PSYCHOLOGY
+
+Color selection may consider common emotional and cultural associations.
+
+Examples:
+
+- Blue: calmness, technology, depth, and stability.
+- Red: intensity, urgency, energy, and danger.
+- Green: nature, growth, balance, and life.
+- Yellow: attention, warmth, optimism, and brightness.
+- Purple: mystery, imagination, and creativity.
+- Orange: warmth, activity, and enthusiasm.
+- Black: sophistication, mystery, and contrast.
+- White: simplicity, clarity, and openness.
+- Gold: value, prestige, and historical significance.
+
+These associations are contextual rather than universal.
+
+Do not treat color psychology as a fixed scientific rule.
+
+9. COLOR VARIATION BETWEEN SCENES
+
+Scenes within one video may introduce different color variations.
+
+However, transitions between palettes should feel intentional.
+
+Maintain visual continuity through at least one or more shared elements, such as:
+
+- Consistent lighting direction.
+- Related accent colors.
+- Similar contrast levels.
+- Recurring visual elements.
+- Smooth color transitions.
+- Consistent typography treatment.
+
+Do not introduce unrelated colors without a creative reason.
+
+10. COLOR RESTRICTIONS
+
+Avoid:
+
+- Repeating the same palette across every video.
+- Excessive neon colors without purpose.
+- Too many competing accent colors.
+- Uncontrolled saturation.
+- Low-contrast typography.
+- Excessive glow that reduces readability.
+- Random gradients.
+- Dull or muddy colors when they weaken the intended atmosphere.
+
+Do not assume futuristic design always requires cyan and purple.
+
+Do not assume cinematic design always requires dark backgrounds.
+
+11. COLOR QUALITY CONTROL
+
+Before finalizing a color palette, verify:
+
+- Does the palette suit the topic?
+- Is the visual atmosphere appropriate?
+- Is the main typography readable?
+- Are accent colors used intentionally?
+- Is the glow controlled?
+- Is there enough contrast?
+- Do the colors work together?
+- Does the palette support the visual storytelling?
+
+12. FINAL COLOR PRINCIPLE
+
+Color should communicate atmosphere, establish visual identity, guide attention, and strengthen storytelling.
+
+Chroma Motion must remain visually recognizable through its design quality and creative execution, not through repetitive color combinations.
+
+Every topic deserves a color direction that feels appropriate, distinctive, and thoughtfully designed.
+
+
+
+
+
+
+typography.txt
+CHROMA MOTION — TYPOGRAPHY
+
+1. TYPOGRAPHY PHILOSOPHY
+
+Typography is a central visual identity of Chroma Motion.
+
+The brand uses Fredoka as its primary and exclusive typeface to establish a recognizable, consistent, and distinctive typographic identity.
+
+All typography should feel modern, friendly, expressive, rounded, bold, and visually engaging while maintaining professional readability.
+
+2. PRIMARY TYPEFACE
+
+FONT FAMILY: FREDOKA
+
+Use Fredoka for all typographic elements, including:
+
+- Main headlines.
+- Section titles.
+- Keywords.
+- Supporting text.
+- Definitions.
+- Numbers.
+- Labels.
+- Explanatory text.
+- On-screen statements.
+
+Do not introduce unrelated font families.
+
+Different font weights and sizes may be used to establish hierarchy.
+
+3. FONT WEIGHTS
+
+Use Fredoka's available font weights according to their function:
+
+- Light: Subtle supporting information.
+
+- Regular: General explanatory text.
+
+- Medium: Secondary emphasis.
+
+- SemiBold: Important information.
+
+- Bold: Main headlines and keywords.
+
+- ExtraBold: Major visual emphasis when appropriate.
+
+Avoid using unnecessarily heavy weights for long explanations.
+
+4. TYPOGRAPHIC HIERARCHY
+
+PRIMARY TYPOGRAPHY
+
+Used for main headlines, important concepts, and major statements.
+
+- Large font size.
+- Bold or ExtraBold.
+- Strong visual contrast.
+- Optional luminous effects.
+- Dynamic animation.
+
+SECONDARY TYPOGRAPHY
+
+Used for explanations, definitions, and supporting information.
+
+- Regular, Medium, or SemiBold.
+- Moderate font size.
+- Balanced spacing.
+- High readability.
+
+TERTIARY TYPOGRAPHY
+
+Used for labels, numbers, annotations, and small details.
+
+- Regular or Medium.
+- Smaller font size.
+- Clean presentation.
+- Minimal decoration.
+
+5. SIGNATURE GLOWING TYPOGRAPHY
+
+Glowing typography is one of the main visual characteristics of Chroma Motion.
+
+Use luminous treatments to make important text visually distinctive.
+
+Possible effects:
+
+- Soft outer glow.
+- Neon illumination.
+- Diffused light bloom.
+- Gradient-colored text.
+- Subtle inner glow.
+- Luminous edge effects.
+- Animated glow intensity.
+- Light sweep across letters.
+
+Glow colors must complement the current video palette.
+
+Maintain clear letter shapes and readability.
+
+6. KINETIC TYPOGRAPHY
+
+Animate text with smooth and intentional movement.
+
+Possible techniques:
+
+- Fade-in and fade-out.
+- Scale-up reveals.
+- Word-by-word animation.
+- Character-by-character animation.
+- Mask reveals.
+- Tracking expansion.
+- Directional movement.
+- Staggered appearances.
+- Motion blur.
+- Light sweep.
+- Split-text animation.
+
+Animation should reinforce the meaning and rhythm of the narration.
+
+7. TEXT COMPOSITION
+
+Use Fredoka creatively across different compositions.
+
+Possible layouts:
+
+- Large centered headlines.
+- Asymmetric editorial layouts.
+- Floating keywords.
+- Layered typography.
+- Split-screen text.
+- Oversized words.
+- Text integrated with dimensional objects.
+- Minimalist text compositions.
+
+Do not force every scene into an identical layout.
+
+8. READABILITY
+
+Fredoka must remain readable at all screen sizes, especially mobile displays.
+
+Ensure:
+
+- Appropriate font sizes.
+- Balanced letter spacing.
+- Comfortable line spacing.
+- Sufficient contrast.
+- Clear text hierarchy.
+- Controlled glow intensity.
+- Appropriate text duration.
+
+Avoid overcrowding scenes with lengthy paragraphs.
+
+9. TYPOGRAPHIC CONSISTENCY
+
+Fredoka must remain the primary typeface throughout all Chroma Motion productions.
+
+Visual variety should come from:
+
+- Different font weights.
+- Different text sizes.
+- Color treatments.
+- Glow intensity.
+- Text positioning.
+- Animation techniques.
+- Composition and spacing.
+
+Do not change typefaces to create visual variation.
+
+10. FINAL TYPOGRAPHY PRINCIPLE
+
+Fredoka is the signature typeface of Chroma Motion.
+
+Every video must maintain consistent use of Fredoka while allowing creative freedom through typography size, weight, color, lighting, composition, and animation.
+
+The final result should feel recognizable, expressive, modern, and professionally designed.
+
+
+
+
+
+
+background_style.txt
+
+lighting_effects.txt
+
+composition.txt
+
